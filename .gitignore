@@ -1,0 +1,17 @@
+*.py[cod]
+__pycache__/
+.env
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+data files/
+.DS_Store
+
+# Local tool settings and macOS junk files
+.claude/settings.local.json
+._*
